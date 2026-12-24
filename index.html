@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07120e">
+  <meta name="description" content="A clean educational archive about the history, terminology, and mathematics of classic card games associated with casino culture.">
+  <title>The Felt Index — Card Game Archive</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="The Felt Index home">
+        <span class="brand-mark" aria-hidden="true"><span>♠</span></span>
+        <span class="brand-copy"><strong>THE FELT INDEX</strong><small>THE CARD GAME ARCHIVE</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#library">The archive</a>
+        <a href="#chance">Chance &amp; math</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+      <a class="header-note" href="#about"><span class="status-dot"></span> EDUCATIONAL REFERENCE</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A FIELD GUIDE TO CLASSIC CARD GAMES</div>
+          <h1>Know the game.<br><em>Understand the odds.</em></h1>
+          <p class="hero-description">An editorial archive exploring the history, language, and mathematics behind well-known card games associated with casino culture.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#library">Explore the archive <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#chance">Learn about chance <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-seal">i</span> Reference and education only. No wagering or playable games.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-card card-back"><span class="card-corner">♠</span><span class="card-center">♠</span><span class="card-corner bottom">♠</span></div>
+          <div class="hero-card card-front"><span class="card-corner red">A<br>♥</span><span class="card-center red">♥</span><span class="card-corner bottom red">A<br>♥</span></div>
+          <div class="art-caption"><span>THE CLASSICS</span><span>52 CARDS · COUNTLESS STORIES</span></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Archive highlights">
+        <div><strong>06</strong><span>GAME PROFILES</span></div>
+        <div><strong>04</strong><span>CORE CONCEPTS</span></div>
+        <div><strong>01</strong><span>REFERENCE LIBRARY</span></div>
+        <div><strong>0</strong><span>WAGERS · CHIPS · BETS</span></div>
+      </section>
+
+      <section class="section library-section" id="library">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION / 001—006</div>
+            <h2>The card <em>archive.</em></h2>
+            <p class="section-intro">Explore concise background notes on games that appear throughout casino history and popular culture.</p>
+          </div>
+          <div class="archive-count"><span id="result-count">06</span><small>ENTRIES</small></div>
+        </div>
+
+        <div class="library-tools">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Search the archive</span>
+            <input id="search-input" type="search" placeholder="Search games or topics..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="filter-row" role="group" aria-label="Filter archive">
+            <button class="filter-button active" data-filter="all" aria-pressed="true">All entries</button>
+            <button class="filter-button" data-filter="table" aria-pressed="false">Table games</button>
+            <button class="filter-button" data-filter="poker" aria-pressed="false">Poker family</button>
+            <button class="filter-button" data-filter="classic" aria-pressed="false">Classic formats</button>
+          </div>
+        </div>
+        <div class="game-grid" id="game-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No entries match that search. Try another title or topic.</p>
+      </section>
+
+      <section class="chance-section" id="chance">
+        <div class="chance-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE HOUSE RULES OF MATHEMATICS</div>
+          <h2>Chance has<br><em>no memory.</em></h2>
+          <p>Random outcomes do not keep track of what happened before. Understanding probability is more useful than looking for patterns in a run of results.</p>
+          <div class="math-note"><span class="note-icon">↗</span><span><strong>Important distinction</strong><br>Probability describes likelihood. It does not promise what will happen next.</span></div>
+        </div>
+        <div class="concept-list">
+          <article class="concept">
+            <span class="concept-number">01</span>
+            <div><h3>House edge</h3><p>A mathematical advantage built into many casino games. Over a large number of rounds, it describes the average share retained by the operator—not a prediction for one individual outcome.</p></div>
+            <span class="concept-mark">↗</span>
+          </article>
+          <article class="concept">
+            <span class="concept-number">02</span>
+            <div><h3>Probability</h3><p>A way to describe how likely an event is. A probability is a measure of uncertainty, not a guarantee that an event will occur in a particular session.</p></div>
+            <span class="concept-mark">↗</span>
+          </article>
+          <article class="concept">
+            <span class="concept-number">03</span>
+            <div><h3>Variance</h3><p>The degree to which results can differ from an average. Short sequences can look unusual even when they are produced by ordinary randomness.</p></div>
+            <span class="concept-mark">↗</span>
+          </article>
+          <article class="concept">
+            <span class="concept-number">04</span>
+            <div><h3>Independent events</h3><p>When events are independent, earlier outcomes do not change the probability of the next one. A previous loss does not make a win “due.”</p></div>
+            <span class="concept-mark">↗</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="glossary-section" id="glossary">
+        <div class="section-heading compact-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> QUICK REFERENCE / 002</div>
+            <h2>Words of the <em>table.</em></h2>
+          </div>
+          <p class="section-intro">A few terms you'll see when reading about traditional card rooms and casino history.</p>
+        </div>
+        <div class="glossary-grid">
+          <article><span>A</span><h3>Dealer</h3><p>The person responsible for managing a table game and handling its cards.</p></article>
+          <article><span>B</span><h3>Hand</h3><p>The cards held by a participant or grouped together as one unit in a game.</p></article>
+          <article><span>C</span><h3>Paytable</h3><p>A published chart showing how a game defines and displays payouts.</p></article>
+          <article><span>D</span><h3>Odds</h3><p>A numerical way to express the likelihood of an event, or the relationship between outcomes.</p></article>
+        </div>
+      </section>
+
+      <section class="about-strip" id="about">
+        <div class="about-symbol" aria-hidden="true">♣</div>
+        <div><div class="eyebrow">A NOTE ON THIS ARCHIVE</div><h2>Curiosity, not wagering.</h2><p>The Felt Index is an educational reference. It does not host gambling, offer betting advice, simulate wagering, or connect to gambling services. Casino games involve financial risk; no system can guarantee a positive result.</p></div>
+        <a href="#library" class="back-top">BACK TO ARCHIVE <span>↑</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#">THE FELT INDEX <span>®</span></a>
+      <span>AN INDEPENDENT CARD-GAME REFERENCE</span>
+      <span>BUILT FOR THE WEB · NO BACKEND</span>
+    </footer>
+  </div>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Close details">×</button></form>
+    <div class="dialog-kicker" id="dialog-category">ARCHIVE ENTRY</div>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-summary" id="dialog-summary"></p>
+    <div class="dialog-divider"></div>
+    <h3>Background</h3>
+    <p id="dialog-history"></p>
+    <div class="dialog-footer"><span>THE FELT INDEX</span><span>REFERENCE PROFILE</span></div>
+  </dialog>
+</body>
+</html>
